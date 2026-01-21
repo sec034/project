@@ -1,0 +1,700 @@
+{
+  "food_database": {
+    "breakfast": {
+      "idli_2pieces": {
+        "calories_per_serving": 80,
+        "protein": 4,
+        "carbs": 16,
+        "fat": 1,
+        "fiber": 2,
+        "serving_size": "2 pieces",
+        "region": "south",
+        "preparation_time": "quick",
+        "health_score": 9,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "all"
+      },
+      "plain_dosa": {
+        "calories_per_serving": 168,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 6,
+        "fiber": 1,
+        "serving_size": "1 medium",
+        "region": "south",
+        "preparation_time": "medium",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "all"
+      },
+      "masala_dosa": {
+        "calories_per_serving": 250,
+        "protein": 6,
+        "carbs": 35,
+        "fat": 10,
+        "fiber": 2,
+        "serving_size": "1 large",
+        "region": "south",
+        "preparation_time": "medium",
+        "health_score": 7,
+        "digestibility": "medium",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "all"
+      },
+      "aloo_paratha": {
+        "calories_per_serving": 300,
+        "protein": 8,
+        "carbs": 45,
+        "fat": 12,
+        "fiber": 4,
+        "serving_size": "1 medium",
+        "region": "north",
+        "preparation_time": "long",
+        "health_score": 6,
+        "digestibility": "heavy",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "winter"
+      },
+      "poha": {
+        "calories_per_serving": 250,
+        "protein": 4,
+        "carbs": 45,
+        "fat": 6,
+        "fiber": 3,
+        "serving_size": "1 bowl",
+        "region": "west",
+        "preparation_time": "quick",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "all"
+      },
+      "besan_chilla": {
+        "calories_per_serving": 236,
+        "protein": 12,
+        "carbs": 28,
+        "fat": 8,
+        "fiber": 5,
+        "serving_size": "1 large",
+        "region": "north",
+        "preparation_time": "medium",
+        "health_score": 9,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning",
+          "evening"
+        ],
+        "season": "all"
+      },
+      "upma": {
+        "calories_per_serving": 209,
+        "protein": 4,
+        "carbs": 35,
+        "fat": 6,
+        "fiber": 3,
+        "serving_size": "1 bowl",
+        "region": "south",
+        "preparation_time": "quick",
+        "health_score": 7,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "all"
+      },
+      "oats_upma": {
+        "calories_per_serving": 180,
+        "protein": 6,
+        "carbs": 30,
+        "fat": 4,
+        "fiber": 4,
+        "serving_size": "1 bowl",
+        "region": "modern",
+        "preparation_time": "quick",
+        "health_score": 9,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning"
+        ],
+        "season": "all"
+      },
+      "sprouts_salad": {
+        "calories_per_serving": 120,
+        "protein": 8,
+        "carbs": 20,
+        "fat": 2,
+        "fiber": 6,
+        "serving_size": "1 bowl",
+        "region": "all",
+        "preparation_time": "quick",
+        "health_score": 10,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning",
+          "evening"
+        ],
+        "season": "all"
+      }
+    },
+    "lunch_dinner": {
+      "brown_rice_cooked": {
+        "calories_per_serving": 216,
+        "protein": 5,
+        "carbs": 45,
+        "fat": 1.8,
+        "fiber": 3.5,
+        "serving_size": "1 cup",
+        "region": "all",
+        "preparation_time": "medium",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "all"
+      },
+      "white_rice_cooked": {
+        "calories_per_serving": 206,
+        "protein": 4.3,
+        "carbs": 45,
+        "fat": 0.6,
+        "fiber": 0.6,
+        "serving_size": "1 cup",
+        "region": "all",
+        "preparation_time": "medium",
+        "health_score": 6,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "all"
+      },
+      "chapati_roti": {
+        "calories_per_serving": 80,
+        "protein": 3,
+        "carbs": 15,
+        "fat": 1,
+        "fiber": 2,
+        "serving_size": "1 medium",
+        "region": "north",
+        "preparation_time": "medium",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "all"
+      },
+      "moong_dal": {
+        "calories_per_serving": 104,
+        "protein": 7,
+        "carbs": 19,
+        "fat": 0.4,
+        "fiber": 8,
+        "serving_size": "1 bowl",
+        "region": "all",
+        "preparation_time": "medium",
+        "health_score": 9,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "all"
+      },
+      "rajma": {
+        "calories_per_serving": 300,
+        "protein": 15,
+        "carbs": 45,
+        "fat": 8,
+        "fiber": 12,
+        "serving_size": "1 bowl",
+        "region": "north",
+        "preparation_time": "long",
+        "health_score": 8,
+        "digestibility": "medium",
+        "meal_timing": [
+          "afternoon"
+        ],
+        "season": "winter"
+      },
+      "palak_paneer": {
+        "calories_per_serving": 280,
+        "protein": 12,
+        "carbs": 10,
+        "fat": 22,
+        "fiber": 4,
+        "serving_size": "1 bowl",
+        "region": "north",
+        "preparation_time": "medium",
+        "health_score": 7,
+        "digestibility": "medium",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "winter"
+      },
+      "chicken_curry": {
+        "calories_per_serving": 250,
+        "protein": 25,
+        "carbs": 8,
+        "fat": 14,
+        "fiber": 2,
+        "serving_size": "1 bowl",
+        "region": "all",
+        "preparation_time": "long",
+        "health_score": 7,
+        "digestibility": "medium",
+        "meal_timing": [
+          "afternoon"
+        ],
+        "season": "all"
+      },
+      "mixed_veg_sabzi": {
+        "calories_per_serving": 140,
+        "protein": 4,
+        "carbs": 18,
+        "fat": 6,
+        "fiber": 5,
+        "serving_size": "1 bowl",
+        "region": "all",
+        "preparation_time": "medium",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "all"
+      },
+      "dal_tadka": {
+        "calories_per_serving": 196,
+        "protein": 9,
+        "carbs": 25,
+        "fat": 8,
+        "fiber": 7,
+        "serving_size": "1 bowl",
+        "region": "all",
+        "preparation_time": "medium",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "all"
+      }
+    },
+    "snacks": {
+      "dhokla_4pieces": {
+        "calories_per_serving": 143,
+        "protein": 5,
+        "carbs": 25,
+        "fat": 3,
+        "fiber": 2,
+        "serving_size": "4 pieces",
+        "region": "west",
+        "preparation_time": "medium",
+        "health_score": 8,
+        "digestibility": "easy",
+        "meal_timing": [
+          "evening"
+        ],
+        "season": "all"
+      },
+      "samosa_1piece": {
+        "calories_per_serving": 150,
+        "protein": 3,
+        "carbs": 18,
+        "fat": 7,
+        "fiber": 2,
+        "serving_size": "1 piece",
+        "region": "north",
+        "preparation_time": "long",
+        "health_score": 4,
+        "digestibility": "heavy",
+        "meal_timing": [
+          "evening"
+        ],
+        "season": "winter"
+      },
+      "bhel_puri": {
+        "calories_per_serving": 150,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 4,
+        "fiber": 2,
+        "serving_size": "1 serving",
+        "region": "west",
+        "preparation_time": "quick",
+        "health_score": 6,
+        "digestibility": "medium",
+        "meal_timing": [
+          "evening"
+        ],
+        "season": "all"
+      },
+      "pani_puri_6pieces": {
+        "calories_per_serving": 120,
+        "protein": 3,
+        "carbs": 22,
+        "fat": 2,
+        "fiber": 2,
+        "serving_size": "6 pieces",
+        "region": "all",
+        "preparation_time": "quick",
+        "health_score": 5,
+        "digestibility": "medium",
+        "meal_timing": [
+          "evening"
+        ],
+        "season": "summer"
+      }
+    },
+    "beverages": {
+      "masala_chai": {
+        "calories_per_serving": 60,
+        "protein": 2,
+        "carbs": 8,
+        "fat": 2,
+        "fiber": 0,
+        "serving_size": "1 cup",
+        "region": "all",
+        "preparation_time": "quick",
+        "health_score": 6,
+        "digestibility": "easy",
+        "meal_timing": [
+          "morning",
+          "evening"
+        ],
+        "season": "winter"
+      },
+      "lassi_sweet": {
+        "calories_per_serving": 180,
+        "protein": 6,
+        "carbs": 28,
+        "fat": 5,
+        "fiber": 0,
+        "serving_size": "1 glass",
+        "region": "north",
+        "preparation_time": "quick",
+        "health_score": 6,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon"
+        ],
+        "season": "summer"
+      },
+      "coconut_water": {
+        "calories_per_serving": 45,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 0.5,
+        "fiber": 3,
+        "serving_size": "1 glass",
+        "region": "south",
+        "preparation_time": "ready",
+        "health_score": 9,
+        "digestibility": "easy",
+        "meal_timing": [
+          "all"
+        ],
+        "season": "summer"
+      },
+      "nimbu_paani": {
+        "calories_per_serving": 50,
+        "protein": 0.2,
+        "carbs": 13,
+        "fat": 0,
+        "fiber": 0,
+        "serving_size": "1 glass",
+        "region": "all",
+        "preparation_time": "quick",
+        "health_score": 7,
+        "digestibility": "easy",
+        "meal_timing": [
+          "afternoon",
+          "evening"
+        ],
+        "season": "summer"
+      }
+    }
+  },
+  "recommendation_patterns": {
+    "frequent_combinations": [
+      {
+        "foods": [
+          "chapati_roti",
+          "dal_tadka",
+          "mixed_veg_sabzi"
+        ],
+        "meal": "lunch_dinner",
+        "frequency": 0.8
+      },
+      {
+        "foods": [
+          "brown_rice_cooked",
+          "moong_dal",
+          "mixed_veg_sabzi"
+        ],
+        "meal": "lunch_dinner",
+        "frequency": 0.7
+      },
+      {
+        "foods": [
+          "idli_2pieces",
+          "coconut_chutney",
+          "sambar"
+        ],
+        "meal": "breakfast",
+        "frequency": 0.9
+      },
+      {
+        "foods": [
+          "plain_dosa",
+          "potato_curry",
+          "coconut_chutney"
+        ],
+        "meal": "breakfast",
+        "frequency": 0.8
+      },
+      {
+        "foods": [
+          "poha",
+          "masala_chai"
+        ],
+        "meal": "breakfast",
+        "frequency": 0.7
+      }
+    ],
+    "goal_based_suggestions": {
+      "weight_loss": {
+        "high_priority": [
+          "sprouts_salad",
+          "moong_dal",
+          "mixed_veg_sabzi",
+          "coconut_water"
+        ],
+        "moderate_priority": [
+          "idli_2pieces",
+          "dhokla_4pieces",
+          "brown_rice_cooked"
+        ],
+        "avoid": [
+          "samosa_1piece",
+          "lassi_sweet",
+          "aloo_paratha"
+        ]
+      },
+      "muscle_gain": {
+        "high_priority": [
+          "besan_chilla",
+          "rajma",
+          "palak_paneer",
+          "chicken_curry"
+        ],
+        "moderate_priority": [
+          "dal_tadka",
+          "masala_chai",
+          "brown_rice_cooked"
+        ],
+        "avoid": [
+          "pani_puri_6pieces",
+          "nimbu_paani"
+        ]
+      },
+      "balanced_diet": {
+        "high_priority": [
+          "chapati_roti",
+          "dal_tadka",
+          "mixed_veg_sabzi",
+          "brown_rice_cooked"
+        ],
+        "moderate_priority": [
+          "plain_dosa",
+          "moong_dal",
+          "dhokla_4pieces"
+        ],
+        "avoid": [
+          "samosa_1piece",
+          "lassi_sweet"
+        ]
+      }
+    },
+    "time_based_suggestions": {
+      "morning": [
+        "idli_2pieces",
+        "poha",
+        "upma",
+        "besan_chilla",
+        "oats_upma"
+      ],
+      "afternoon": [
+        "brown_rice_cooked",
+        "chapati_roti",
+        "dal_tadka",
+        "rajma",
+        "chicken_curry"
+      ],
+      "evening": [
+        "dhokla_4pieces",
+        "bhel_puri",
+        "masala_chai",
+        "mixed_veg_sabzi"
+      ]
+    },
+    "seasonal_suggestions": {
+      "summer": [
+        "coconut_water",
+        "nimbu_paani",
+        "pani_puri_6pieces",
+        "plain_dosa",
+        "idli_2pieces"
+      ],
+      "winter": [
+        "masala_chai",
+        "aloo_paratha",
+        "rajma",
+        "palak_paneer",
+        "samosa_1piece"
+      ],
+      "monsoon": [
+        "bhel_puri",
+        "upma",
+        "masala_chai",
+        "dal_tadka",
+        "mixed_veg_sabzi"
+      ]
+    },
+    "regional_preferences": {
+      "north": [
+        "chapati_roti",
+        "aloo_paratha",
+        "rajma",
+        "palak_paneer",
+        "lassi_sweet"
+      ],
+      "south": [
+        "idli_2pieces",
+        "plain_dosa",
+        "upma",
+        "coconut_water",
+        "mixed_veg_sabzi"
+      ],
+      "west": [
+        "poha",
+        "dhokla_4pieces",
+        "bhel_puri",
+        "pani_puri_6pieces"
+      ],
+      "east": [
+        "dal_tadka",
+        "mixed_veg_sabzi",
+        "brown_rice_cooked"
+      ]
+    }
+  },
+  "smart_features": {
+    "eating_patterns": {
+      "breakfast_skippers": {
+        "suggestion": "Start with light options like idli or upma",
+        "foods": [
+          "idli_2pieces",
+          "upma",
+          "poha"
+        ]
+      },
+      "heavy_breakfast_eaters": {
+        "suggestion": "Balance with lighter lunch",
+        "lunch_foods": [
+          "moong_dal",
+          "mixed_veg_sabzi",
+          "brown_rice_cooked"
+        ]
+      },
+      "late_night_eaters": {
+        "suggestion": "Choose easily digestible foods",
+        "foods": [
+          "idli_2pieces",
+          "moong_dal",
+          "coconut_water"
+        ]
+      }
+    },
+    "nutritional_gaps": {
+      "low_protein": [
+        "besan_chilla",
+        "rajma",
+        "moong_dal",
+        "chicken_curry"
+      ],
+      "low_fiber": [
+        "brown_rice_cooked",
+        "mixed_veg_sabzi",
+        "sprouts_salad"
+      ],
+      "high_sodium": [
+        "coconut_water",
+        "nimbu_paani",
+        "plain_dosa"
+      ],
+      "low_iron": [
+        "palak_paneer",
+        "sprouts_salad",
+        "mixed_veg_sabzi"
+      ]
+    },
+    "mood_based_suggestions": {
+      "comfort_food": [
+        "aloo_paratha",
+        "rajma",
+        "masala_chai",
+        "kheer"
+      ],
+      "energy_boost": [
+        "besan_chilla",
+        "oats_upma",
+        "coconut_water"
+      ],
+      "light_mood": [
+        "idli_2pieces",
+        "dhokla_4pieces",
+        "nimbu_paani"
+      ],
+      "celebration": [
+        "lassi_sweet",
+        "palak_paneer",
+        "chicken_curry"
+      ]
+    }
+  },
+  "app_info": {
+    "name": "Smart Indian Food Tracker",
+    "version": "3.0",
+    "description": "AI-powered Indian food tracking with smart recommendations",
+    "features": [
+      "Pattern-based food suggestions",
+      "Seasonal recommendations",
+      "Regional cuisine preferences",
+      "Goal-oriented meal planning",
+      "Nutritional gap analysis",
+      "Eating habit insights"
+    ]
+  }
+}

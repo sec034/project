@@ -1,0 +1,689 @@
+{
+  "food_database": {
+    "breakfast": {
+      "idli_2pieces": {
+        "calories_per_serving": 80,
+        "protein": 4,
+        "carbs": 16,
+        "fat": 1,
+        "fiber": 2,
+        "serving_size": "2 pieces"
+      },
+      "plain_dosa": {
+        "calories_per_serving": 168,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 6,
+        "fiber": 1,
+        "serving_size": "1 medium"
+      },
+      "masala_dosa": {
+        "calories_per_serving": 250,
+        "protein": 6,
+        "carbs": 35,
+        "fat": 10,
+        "fiber": 2,
+        "serving_size": "1 large"
+      },
+      "uttapam": {
+        "calories_per_serving": 258,
+        "protein": 5,
+        "carbs": 40,
+        "fat": 8,
+        "fiber": 2,
+        "serving_size": "1 medium"
+      },
+      "upma": {
+        "calories_per_serving": 209,
+        "protein": 4,
+        "carbs": 35,
+        "fat": 6,
+        "fiber": 3,
+        "serving_size": "1 bowl"
+      },
+      "rava_idli_2pieces": {
+        "calories_per_serving": 120,
+        "protein": 3,
+        "carbs": 22,
+        "fat": 2,
+        "fiber": 1,
+        "serving_size": "2 pieces"
+      },
+      "aloo_paratha": {
+        "calories_per_serving": 300,
+        "protein": 8,
+        "carbs": 45,
+        "fat": 12,
+        "fiber": 4,
+        "serving_size": "1 medium"
+      },
+      "plain_paratha": {
+        "calories_per_serving": 260,
+        "protein": 6,
+        "carbs": 40,
+        "fat": 9,
+        "fiber": 3,
+        "serving_size": "1 medium"
+      },
+      "poha": {
+        "calories_per_serving": 250,
+        "protein": 4,
+        "carbs": 45,
+        "fat": 6,
+        "fiber": 3,
+        "serving_size": "1 bowl"
+      },
+      "besan_chilla": {
+        "calories_per_serving": 236,
+        "protein": 12,
+        "carbs": 28,
+        "fat": 8,
+        "fiber": 5,
+        "serving_size": "1 large"
+      },
+      "dal_paratha": {
+        "calories_per_serving": 280,
+        "protein": 12,
+        "carbs": 42,
+        "fat": 8,
+        "fiber": 6,
+        "serving_size": "1 medium"
+      },
+      "stuffed_paratha": {
+        "calories_per_serving": 320,
+        "protein": 9,
+        "carbs": 48,
+        "fat": 12,
+        "fiber": 5,
+        "serving_size": "1 medium"
+      },
+      "oats_upma": {
+        "calories_per_serving": 180,
+        "protein": 6,
+        "carbs": 30,
+        "fat": 4,
+        "fiber": 4,
+        "serving_size": "1 bowl"
+      },
+      "dhokla_4pieces": {
+        "calories_per_serving": 143,
+        "protein": 5,
+        "carbs": 25,
+        "fat": 3,
+        "fiber": 2,
+        "serving_size": "4 pieces"
+      },
+      "sprouts_salad": {
+        "calories_per_serving": 120,
+        "protein": 8,
+        "carbs": 20,
+        "fat": 2,
+        "fiber": 6,
+        "serving_size": "1 bowl"
+      },
+      "vada_2pieces": {
+        "calories_per_serving": 280,
+        "protein": 6,
+        "carbs": 36,
+        "fat": 12,
+        "fiber": 4,
+        "serving_size": "2 pieces"
+      }
+    },
+    "lunch_dinner": {
+      "white_rice_cooked": {
+        "calories_per_serving": 206,
+        "protein": 4.3,
+        "carbs": 45,
+        "fat": 0.6,
+        "fiber": 0.6,
+        "serving_size": "1 cup"
+      },
+      "brown_rice_cooked": {
+        "calories_per_serving": 216,
+        "protein": 5,
+        "carbs": 45,
+        "fat": 1.8,
+        "fiber": 3.5,
+        "serving_size": "1 cup"
+      },
+      "basmati_rice_cooked": {
+        "calories_per_serving": 191,
+        "protein": 4,
+        "carbs": 39,
+        "fat": 0.5,
+        "fiber": 0.7,
+        "serving_size": "1 cup"
+      },
+      "vegetable_rice": {
+        "calories_per_serving": 280,
+        "protein": 6,
+        "carbs": 50,
+        "fat": 6,
+        "fiber": 3,
+        "serving_size": "1 plate"
+      },
+      "jeera_rice": {
+        "calories_per_serving": 250,
+        "protein": 5,
+        "carbs": 45,
+        "fat": 6,
+        "fiber": 1,
+        "serving_size": "1 cup"
+      },
+      "chapati_roti": {
+        "calories_per_serving": 80,
+        "protein": 3,
+        "carbs": 15,
+        "fat": 1,
+        "fiber": 2,
+        "serving_size": "1 medium"
+      },
+      "phulka": {
+        "calories_per_serving": 70,
+        "protein": 2.5,
+        "carbs": 14,
+        "fat": 0.5,
+        "fiber": 2,
+        "serving_size": "1 small"
+      },
+      "tandoori_roti": {
+        "calories_per_serving": 155,
+        "protein": 6,
+        "carbs": 32,
+        "fat": 1,
+        "fiber": 3,
+        "serving_size": "1 piece"
+      },
+      "naan": {
+        "calories_per_serving": 300,
+        "protein": 9,
+        "carbs": 45,
+        "fat": 10,
+        "fiber": 2,
+        "serving_size": "1 medium"
+      },
+      "kulcha": {
+        "calories_per_serving": 280,
+        "protein": 8,
+        "carbs": 40,
+        "fat": 9,
+        "fiber": 2,
+        "serving_size": "1 medium"
+      },
+      "moong_dal": {
+        "calories_per_serving": 104,
+        "protein": 7,
+        "carbs": 19,
+        "fat": 0.4,
+        "fiber": 8,
+        "serving_size": "1 bowl"
+      },
+      "toor_dal": {
+        "calories_per_serving": 120,
+        "protein": 8,
+        "carbs": 22,
+        "fat": 0.5,
+        "fiber": 7,
+        "serving_size": "1 bowl"
+      },
+      "masoor_dal": {
+        "calories_per_serving": 116,
+        "protein": 9,
+        "carbs": 20,
+        "fat": 0.4,
+        "fiber": 8,
+        "serving_size": "1 bowl"
+      },
+      "chana_dal": {
+        "calories_per_serving": 160,
+        "protein": 9,
+        "carbs": 27,
+        "fat": 2.6,
+        "fiber": 5,
+        "serving_size": "1 bowl"
+      },
+      "dal_tadka": {
+        "calories_per_serving": 196,
+        "protein": 9,
+        "carbs": 25,
+        "fat": 8,
+        "fiber": 7,
+        "serving_size": "1 bowl"
+      },
+      "dal_fry": {
+        "calories_per_serving": 180,
+        "protein": 8,
+        "carbs": 22,
+        "fat": 7,
+        "fiber": 6,
+        "serving_size": "1 bowl"
+      },
+      "rajma": {
+        "calories_per_serving": 300,
+        "protein": 15,
+        "carbs": 45,
+        "fat": 8,
+        "fiber": 12,
+        "serving_size": "1 bowl"
+      },
+      "chole": {
+        "calories_per_serving": 280,
+        "protein": 12,
+        "carbs": 40,
+        "fat": 8,
+        "fiber": 10,
+        "serving_size": "1 bowl"
+      },
+      "aloo_sabzi": {
+        "calories_per_serving": 150,
+        "protein": 3,
+        "carbs": 25,
+        "fat": 5,
+        "fiber": 3,
+        "serving_size": "1 bowl"
+      },
+      "bhindi_sabzi": {
+        "calories_per_serving": 120,
+        "protein": 3,
+        "carbs": 15,
+        "fat": 6,
+        "fiber": 4,
+        "serving_size": "1 bowl"
+      },
+      "gobi_sabzi": {
+        "calories_per_serving": 100,
+        "protein": 3,
+        "carbs": 12,
+        "fat": 4,
+        "fiber": 3,
+        "serving_size": "1 bowl"
+      },
+      "palak_sabzi": {
+        "calories_per_serving": 80,
+        "protein": 4,
+        "carbs": 8,
+        "fat": 4,
+        "fiber": 3,
+        "serving_size": "1 bowl"
+      },
+      "mixed_veg_sabzi": {
+        "calories_per_serving": 140,
+        "protein": 4,
+        "carbs": 18,
+        "fat": 6,
+        "fiber": 5,
+        "serving_size": "1 bowl"
+      },
+      "baingan_sabzi": {
+        "calories_per_serving": 110,
+        "protein": 2,
+        "carbs": 12,
+        "fat": 6,
+        "fiber": 4,
+        "serving_size": "1 bowl"
+      },
+      "lauki_sabzi": {
+        "calories_per_serving": 70,
+        "protein": 2,
+        "carbs": 8,
+        "fat": 3,
+        "fiber": 2,
+        "serving_size": "1 bowl"
+      },
+      "paneer_butter_masala": {
+        "calories_per_serving": 350,
+        "protein": 15,
+        "carbs": 12,
+        "fat": 28,
+        "fiber": 2,
+        "serving_size": "1 bowl"
+      },
+      "palak_paneer": {
+        "calories_per_serving": 280,
+        "protein": 12,
+        "carbs": 10,
+        "fat": 22,
+        "fiber": 4,
+        "serving_size": "1 bowl"
+      },
+      "shahi_paneer": {
+        "calories_per_serving": 320,
+        "protein": 14,
+        "carbs": 15,
+        "fat": 25,
+        "fiber": 2,
+        "serving_size": "1 bowl"
+      },
+      "paneer_tikka_masala": {
+        "calories_per_serving": 310,
+        "protein": 16,
+        "carbs": 12,
+        "fat": 23,
+        "fiber": 2,
+        "serving_size": "1 bowl"
+      },
+      "chicken_curry": {
+        "calories_per_serving": 250,
+        "protein": 25,
+        "carbs": 8,
+        "fat": 14,
+        "fiber": 2,
+        "serving_size": "1 bowl"
+      },
+      "butter_chicken": {
+        "calories_per_serving": 400,
+        "protein": 28,
+        "carbs": 10,
+        "fat": 28,
+        "fiber": 1,
+        "serving_size": "1 bowl"
+      },
+      "chicken_tikka_masala": {
+        "calories_per_serving": 380,
+        "protein": 30,
+        "carbs": 12,
+        "fat": 25,
+        "fiber": 2,
+        "serving_size": "1 bowl"
+      },
+      "fish_curry": {
+        "calories_per_serving": 220,
+        "protein": 22,
+        "carbs": 8,
+        "fat": 12,
+        "fiber": 1,
+        "serving_size": "1 bowl"
+      },
+      "mutton_curry": {
+        "calories_per_serving": 320,
+        "protein": 28,
+        "carbs": 6,
+        "fat": 20,
+        "fiber": 1,
+        "serving_size": "1 bowl"
+      }
+    },
+    "snacks": {
+      "samosa_1piece": {
+        "calories_per_serving": 150,
+        "protein": 3,
+        "carbs": 18,
+        "fat": 7,
+        "fiber": 2,
+        "serving_size": "1 piece"
+      },
+      "pakoda_4pieces": {
+        "calories_per_serving": 200,
+        "protein": 5,
+        "carbs": 20,
+        "fat": 12,
+        "fiber": 2,
+        "serving_size": "4 pieces"
+      },
+      "vada_pav": {
+        "calories_per_serving": 217,
+        "protein": 5,
+        "carbs": 28,
+        "fat": 9,
+        "fiber": 3,
+        "serving_size": "1 piece"
+      },
+      "bhel_puri": {
+        "calories_per_serving": 150,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 4,
+        "fiber": 2,
+        "serving_size": "1 serving"
+      },
+      "aloo_tikki": {
+        "calories_per_serving": 180,
+        "protein": 4,
+        "carbs": 25,
+        "fat": 7,
+        "fiber": 3,
+        "serving_size": "1 piece"
+      },
+      "kachori_1piece": {
+        "calories_per_serving": 180,
+        "protein": 4,
+        "carbs": 22,
+        "fat": 8,
+        "fiber": 2,
+        "serving_size": "1 piece"
+      },
+      "dhokla_4pieces": {
+        "calories_per_serving": 143,
+        "protein": 5,
+        "carbs": 25,
+        "fat": 3,
+        "fiber": 2,
+        "serving_size": "4 pieces"
+      },
+      "pani_puri_6pieces": {
+        "calories_per_serving": 120,
+        "protein": 3,
+        "carbs": 22,
+        "fat": 2,
+        "fiber": 2,
+        "serving_size": "6 pieces"
+      }
+    },
+    "beverages": {
+      "masala_chai": {
+        "calories_per_serving": 60,
+        "protein": 2,
+        "carbs": 8,
+        "fat": 2,
+        "fiber": 0,
+        "serving_size": "1 cup"
+      },
+      "coffee_with_milk": {
+        "calories_per_serving": 45,
+        "protein": 2,
+        "carbs": 6,
+        "fat": 1,
+        "fiber": 0,
+        "serving_size": "1 cup"
+      },
+      "lassi_sweet": {
+        "calories_per_serving": 180,
+        "protein": 6,
+        "carbs": 28,
+        "fat": 5,
+        "fiber": 0,
+        "serving_size": "1 glass"
+      },
+      "lassi_plain": {
+        "calories_per_serving": 120,
+        "protein": 6,
+        "carbs": 12,
+        "fat": 4,
+        "fiber": 0,
+        "serving_size": "1 glass"
+      },
+      "nimbu_paani": {
+        "calories_per_serving": 50,
+        "protein": 0.2,
+        "carbs": 13,
+        "fat": 0,
+        "fiber": 0,
+        "serving_size": "1 glass"
+      },
+      "coconut_water": {
+        "calories_per_serving": 45,
+        "protein": 2,
+        "carbs": 9,
+        "fat": 0.5,
+        "fiber": 3,
+        "serving_size": "1 glass"
+      },
+      "buttermilk": {
+        "calories_per_serving": 40,
+        "protein": 2,
+        "carbs": 5,
+        "fat": 1,
+        "fiber": 0,
+        "serving_size": "1 glass"
+      },
+      "sugarcane_juice": {
+        "calories_per_serving": 180,
+        "protein": 0.2,
+        "carbs": 50,
+        "fat": 0,
+        "fiber": 0,
+        "serving_size": "1 glass"
+      }
+    }
+  },
+  "calorie_recommendations": {
+    "sedentary": {
+      "female_19_30": 1800,
+      "female_31_60": 1600,
+      "female_60_plus": 1600,
+      "male_19_30": 2400,
+      "male_31_60": 2200,
+      "male_60_plus": 2000
+    },
+    "moderately_active": {
+      "female_19_30": 2000,
+      "female_31_60": 1800,
+      "female_60_plus": 1800,
+      "male_19_30": 2600,
+      "male_31_60": 2400,
+      "male_60_plus": 2200
+    },
+    "active": {
+      "female_19_30": 2400,
+      "female_31_60": 2200,
+      "female_60_plus": 2200,
+      "male_19_30": 3000,
+      "male_31_60": 2800,
+      "male_60_plus": 2600
+    }
+  },
+  "meal_suggestions": {
+    "weight_loss": {
+      "breakfast": [
+        {
+          "food": "idli_2pieces",
+          "reason": "Steamed, low calorie, easy to digest"
+        },
+        {
+          "food": "oats_upma",
+          "reason": "High fiber, keeps you full longer"
+        },
+        {
+          "food": "sprouts_salad",
+          "reason": "High protein, very low calorie"
+        },
+        {
+          "food": "besan_chilla",
+          "reason": "High protein, gluten-free, filling"
+        }
+      ],
+      "lunch_dinner": [
+        {
+          "food": "moong_dal",
+          "reason": "Light, easy to digest, high protein"
+        },
+        {
+          "food": "brown_rice_cooked",
+          "reason": "High fiber, complex carbs"
+        },
+        {
+          "food": "palak_sabzi",
+          "reason": "Very low calorie, nutrient dense"
+        },
+        {
+          "food": "chapati_roti",
+          "reason": "Portion control, whole wheat fiber"
+        }
+      ],
+      "snacks": [
+        {
+          "food": "dhokla_4pieces",
+          "reason": "Steamed, fermented, probiotic"
+        },
+        {
+          "food": "pani_puri_6pieces",
+          "reason": "Low calorie when portion controlled"
+        }
+      ]
+    },
+    "muscle_gain": {
+      "breakfast": [
+        {
+          "food": "dal_paratha",
+          "reason": "High protein combination"
+        },
+        {
+          "food": "besan_chilla",
+          "reason": "12g protein per serving"
+        },
+        {
+          "food": "stuffed_paratha",
+          "reason": "Carbs + protein for energy"
+        }
+      ],
+      "lunch_dinner": [
+        {
+          "food": "rajma",
+          "reason": "15g protein, complete amino acids"
+        },
+        {
+          "food": "paneer_butter_masala",
+          "reason": "High protein, calcium"
+        },
+        {
+          "food": "chicken_curry",
+          "reason": "Lean protein, muscle building"
+        },
+        {
+          "food": "chole",
+          "reason": "Plant protein with complex carbs"
+        }
+      ]
+    },
+    "balanced_diet": {
+      "breakfast": [
+        {
+          "food": "plain_dosa",
+          "reason": "Fermented, probiotics, balanced macros"
+        },
+        {
+          "food": "poha",
+          "reason": "Light carbs, easy digestion"
+        },
+        {
+          "food": "upma",
+          "reason": "Balanced nutrition, customizable"
+        }
+      ],
+      "lunch_dinner": [
+        {
+          "food": "dal_tadka",
+          "reason": "Protein + healthy fats"
+        },
+        {
+          "food": "mixed_veg_sabzi",
+          "reason": "Variety of nutrients"
+        },
+        {
+          "food": "basmati_rice_cooked",
+          "reason": "Lower GI than white rice"
+        },
+        {
+          "food": "tandoori_roti",
+          "reason": "No added fats, whole wheat"
+        }
+      ]
+    }
+  },
+  "app_info": {
+    "name": "Indian Food Tracker",
+    "version": "2.0",
+    "description": "Track Indian meals with breakfast, lunch, dinner categorization"
+  }
+}
